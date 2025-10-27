@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: Arial, sans-serif;
+  }
+}
+
+@layer components {
+  .hero-overlay {
+    background: linear-gradient(to bottom, rgba(0,0,0,0.3), rgba(0,0,0,0.6));
+  }
+  
+  .hero-text {
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+  }
+  
+  .news-card {
+    transition: transform 0.2s ease-in-out;
+  }
+  
+  .news-card:hover {
+    transform: translateY(-2px);
+  }
+  
+  .schedule-table {
+    border-collapse: collapse;
+  }
+  
+  .schedule-table td,
+  .schedule-table th {
+    border: 1px solid #e5e7eb;
+    padding: 8px 12px;
+  }
+  
+  .footer-gradient {
+    background: linear-gradient(135deg, #374151 0%, #1f2937 100%);
+  }
+}
